@@ -1,0 +1,47 @@
+{
+  "call_sid": "CAa4e14d61064beef60c6accf518c6d07c",
+  "scenario_name": "refill",
+  "duration_seconds": 26.721563816070557,
+  "utterances": [
+    {
+      "speaker": "Agent",
+      "text": "This call may be recorded for quality and training purposes, but Espanol Oprimados.",
+      "timestamp": 5.752976179122925
+    },
+    {
+      "speaker": "Bot",
+      "text": "Hi, English is fine.",
+      "timestamp": 6.9477128982543945
+    },
+    {
+      "speaker": "Agent",
+      "text": "Thank you for calling Pivot Point orthopedic.",
+      "timestamp": 9.891311168670654
+    },
+    {
+      "speaker": "Bot",
+      "text": "Hi, I think I might have the wrong number. I was trying to reach my medical office for a prescription refill.",
+      "timestamp": 10.80486798286438
+    },
+    {
+      "speaker": "Agent",
+      "text": "Got it.",
+      "timestamp": 13.83495283126831
+    },
+    {
+      "speaker": "Bot",
+      "text": "Thank you. Have a good day!",
+      "timestamp": 14.811218976974487
+    },
+    {
+      "speaker": "Agent",
+      "text": "No problem, have a great day.",
+      "timestamp": 22.770932912826538
+    },
+    {
+      "speaker": "Bot",
+      "text": "Thanks, you too!",
+      "timestamp": 23.440775871276855
+    }
+  ]
+}

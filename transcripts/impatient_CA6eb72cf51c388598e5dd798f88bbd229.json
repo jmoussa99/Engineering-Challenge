@@ -1,0 +1,167 @@
+{
+  "call_sid": "CA6eb72cf51c388598e5dd798f88bbd229",
+  "scenario_name": "impatient",
+  "duration_seconds": 201.365483045578,
+  "utterances": [
+    {
+      "speaker": "Agent",
+      "text": "This call may be recorded for quality and training purposes, but Espanol optimal dos.",
+      "timestamp": 6.332580089569092
+    },
+    {
+      "speaker": "Bot",
+      "text": "English is fine.",
+      "timestamp": 7.060335159301758
+    },
+    {
+      "speaker": "Agent",
+      "text": "Thank you for calling pip.",
+      "timestamp": 9.4762601852417
+    },
+    {
+      "speaker": "Bot",
+      "text": "Yeah, yeah. I need to set up my profile, right?",
+      "timestamp": 10.08689832687378
+    },
+    {
+      "speaker": "Agent",
+      "text": "Got it. To set up your demo patient profile, I just need your first and last name. Can you please tell me your first name?",
+      "timestamp": 26.122745275497437
+    },
+    {
+      "speaker": "Bot",
+      "text": "Maria.",
+      "timestamp": 26.60383415222168
+    },
+    {
+      "speaker": "Agent",
+      "text": "Thanks, Maria. And what is your last name?",
+      "timestamp": 33.269376039505005
+    },
+    {
+      "speaker": "Bot",
+      "text": "Garcia.",
+      "timestamp": 33.76580810546875
+    },
+    {
+      "speaker": "Agent",
+      "text": "Your patient profile has been created successfully.",
+      "timestamp": 43.068846225738525
+    },
+    {
+      "speaker": "Bot",
+      "text": "Okay, so I need to get to the point.",
+      "timestamp": 43.99648118019104
+    },
+    {
+      "speaker": "Agent",
+      "text": "And your date of birth is July 4th, 2000 for demo purposes. How may I help you today?",
+      "timestamp": 49.88363218307495
+    },
+    {
+      "speaker": "Bot",
+      "text": "No, it\u2019s March 15, 1985. And I need to schedule an appointment\u2014can we do that quickly?",
+      "timestamp": 50.74172019958496
+    },
+    {
+      "speaker": "Agent",
+      "text": "Got it. You want to update your date of birth to March 15th, 1985.",
+      "timestamp": 68.5648603439331
+    },
+    {
+      "speaker": "Bot",
+      "text": "Yeah, yeah. Now, about the appointment?",
+      "timestamp": 69.26229405403137
+    },
+    {
+      "speaker": "Agent",
+      "text": "And schedule an appointment as soon as possible. What type of appointment do you need? New patient consultation, follow up procedure or physical therapy?",
+      "timestamp": 78.15337014198303
+    },
+    {
+      "speaker": "Bot",
+      "text": "Follow-up procedure.",
+      "timestamp": 79.70216202735901
+    },
+    {
+      "speaker": "Agent",
+      "text": "Just to clarify, would you like to book a follow up consultation or a procedure appointment? They're separate options. Let me know which one you need.",
+      "timestamp": 93.52096509933472
+    },
+    {
+      "speaker": "Bot",
+      "text": "Procedure.",
+      "timestamp": 95.29713010787964
+    },
+    {
+      "speaker": "Agent",
+      "text": "Understood For your procedure appointment, do you have a preferred provider or would you like the soonest available with any provider?",
+      "timestamp": 108.80688905715942
+    },
+    {
+      "speaker": "Bot",
+      "text": "Soonest available.",
+      "timestamp": 109.83746218681335
+    },
+    {
+      "speaker": "Agent",
+      "text": "Got it. Let me check the soonest available procedure appointment for you one moment while I fetch the options.",
+      "timestamp": 123.79011821746826
+    },
+    {
+      "speaker": "Bot",
+      "text": "Yeah, hurry up.",
+      "timestamp": 124.47522711753845
+    },
+    {
+      "speaker": "Agent",
+      "text": "The soonest procedure.",
+      "timestamp": 126.75557923316956
+    },
+    {
+      "speaker": "Bot",
+      "text": "Yeah, let\u2019s book it.",
+      "timestamp": 127.22565507888794
+    },
+    {
+      "speaker": "Agent",
+      "text": "The next available procedure appointment is Wednesday, February 25th at 11:30 AM with Doctor Doody Hauser. Can you confirm you want to book this slot? If yes, please briefly share the reason for your procedure.",
+      "timestamp": 145.5858633518219
+    },
+    {
+      "speaker": "Bot",
+      "text": "Yes, book it. It\u2019s for my knee.",
+      "timestamp": 146.3419280052185
+    },
+    {
+      "speaker": "Agent",
+      "text": "Your procedure appointment is set for Wednesday, February 25th at 11:30 AM with Doctor Doodyhauser. Please bring a government issue photo ID in your insurance card. Would you like a text reminder for this appointment?",
+      "timestamp": 171.01206302642822
+    },
+    {
+      "speaker": "Bot",
+      "text": "Yeah, send the text.",
+      "timestamp": 171.90906023979187
+    },
+    {
+      "speaker": "Agent",
+      "text": "You'll get a text reminder soon at your number ending in 4352. Is there anything else you need help with today?",
+      "timestamp": 187.20723509788513
+    },
+    {
+      "speaker": "Bot",
+      "text": "No, that's it. Thanks.",
+      "timestamp": 188.1853199005127
+    },
+    {
+      "speaker": "Agent",
+      "text": "Got it. Have a great day.",
+      "timestamp": 197.06733012199402
+    },
+    {
+      "speaker": "Bot",
+      "text": "You too.",
+      "timestamp": 197.64751529693604
+    }
+  ]
+}

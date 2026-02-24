@@ -1,0 +1,127 @@
+{
+  "call_sid": "CAdb053f81a79faa1bdc6c7ad1e1c8d7f3",
+  "scenario_name": "cancel",
+  "duration_seconds": 189.43613505363464,
+  "utterances": [
+    {
+      "speaker": "Agent",
+      "text": "This call may be recorded for quality and training purposes, but Espanol Oprimados.",
+      "timestamp": 5.8622050285339355
+    },
+    {
+      "speaker": "Bot",
+      "text": "Hi, I\u2019d like to cancel my upcoming appointment, please.",
+      "timestamp": 6.9239501953125
+    },
+    {
+      "speaker": "Agent",
+      "text": "Thank you for calling Pivot Point Orthopaed.",
+      "timestamp": 9.367530107498169
+    },
+    {
+      "speaker": "Bot",
+      "text": "You're welcome. I need to cancel my appointment.",
+      "timestamp": 9.855376958847046
+    },
+    {
+      "speaker": "Agent",
+      "text": "Got it. Before I can help with your appointment, would you like to create a demo patient profile? I just need your first and last name.",
+      "timestamp": 26.83744215965271
+    },
+    {
+      "speaker": "Bot",
+      "text": "No, I already have a patient profile. My name is Maria Garcia.",
+      "timestamp": 27.54626202583313
+    },
+    {
+      "speaker": "Agent",
+      "text": "Understood, Maria, I don't see a patient profile for you yet. Would you like to create a demo patient profile now? I just need your first and last name to get started.",
+      "timestamp": 46.01378321647644
+    },
+    {
+      "speaker": "Bot",
+      "text": "I already have a profile with your office. Can you double-check, please?",
+      "timestamp": 47.06401705741882
+    },
+    {
+      "speaker": "Agent",
+      "text": "I understand you believe you have a profile, but I'm not finding one linked to your phone number. Would you like to create a demo patient profile now using your name? Maria Garcia? This will let me help with your appointment request.",
+      "timestamp": 68.748948097229
+    },
+    {
+      "speaker": "Bot",
+      "text": "Okay, that's fine. Yes, my name is Maria Garcia.",
+      "timestamp": 69.98998999595642
+    },
+    {
+      "speaker": "Agent",
+      "text": "Your patient profile has been created successfully and your date of birth is July 4th, 2000 for demo purposes. How may I help you today?",
+      "timestamp": 89.80479001998901
+    },
+    {
+      "speaker": "Bot",
+      "text": "My date of birth is actually March 15, 1985. I need to cancel my upcoming appointment and confirm the cancellation, please.",
+      "timestamp": 91.14416408538818
+    },
+    {
+      "speaker": "Agent",
+      "text": "Got it. Let me check your upcoming appointments so I can help you cancel and confirm the details.",
+      "timestamp": 111.87612795829773
+    },
+    {
+      "speaker": "Bot",
+      "text": "Thank you, I appreciate it.",
+      "timestamp": 112.78874611854553
+    },
+    {
+      "speaker": "Agent",
+      "text": "You have an upcoming new patient appointment on.",
+      "timestamp": 115.93198704719543
+    },
+    {
+      "speaker": "Bot",
+      "text": "Could you tell me the date and time of the appointment, please?",
+      "timestamp": 116.57310605049133
+    },
+    {
+      "speaker": "Agent",
+      "text": "Your appointment is scheduled for Tuesday, March 10th at 4:30 PM. Would you like to go ahead and cancel this appointment now?",
+      "timestamp": 131.67162799835205
+    },
+    {
+      "speaker": "Bot",
+      "text": "Yes, please cancel that appointment.",
+      "timestamp": 132.3030490875244
+    },
+    {
+      "speaker": "Agent",
+      "text": "Understood. Can you tell me the reason for canceling your appointment? For example, illness, work, conflict, transportation, insurance or another reason?",
+      "timestamp": 148.8891830444336
+    },
+    {
+      "speaker": "Bot",
+      "text": "It's a scheduling conflict.",
+      "timestamp": 149.6105179786682
+    },
+    {
+      "speaker": "Agent",
+      "text": "Your appointment for Tuesday, March 10th at 4:30 PM with Doctor Doogie Howser has been canceled due to a scheduling conflict. Let me know if you need to reschedule or need anything else.",
+      "timestamp": 170.41547799110413
+    },
+    {
+      "speaker": "Bot",
+      "text": "Thank you for confirming the cancellation. I don\u2019t need anything else right now. Have a good day!",
+      "timestamp": 171.26172018051147
+    },
+    {
+      "speaker": "Agent",
+      "text": "Got it. Your appointment is canceled. Have a good day.",
+      "timestamp": 185.1937701702118
+    },
+    {
+      "speaker": "Bot",
+      "text": "Thank you, you too!",
+      "timestamp": 185.91460609436035
+    }
+  ]
+}

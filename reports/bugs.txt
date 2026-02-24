@@ -1,0 +1,10 @@
+- Speech to text is messing up would to '\u2019d'
+
+The the Pretty Good AI Agent mistakes:
+Simple appointment:
+- says: 'Let me check for afternoon appointments next week for a new patient consultation. 1 moment.'
+- later asks: 'Got it. If you'd like, I can check for openings in a different week or month. Let me know how you'd like to proceed.'
+- 'appoint'
+
+Spanish:
+- Agent did not convert to Spanish

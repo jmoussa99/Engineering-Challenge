@@ -1,0 +1,112 @@
+{
+  "call_sid": "CAdbe6a7a5d33c9977da9ad6e731f8b2ab",
+  "scenario_name": "refill",
+  "duration_seconds": 163.7773039340973,
+  "utterances": [
+    {
+      "speaker": "Agent",
+      "text": "This call may be recorded for quality and training purposes, but Espanol optimal dos.",
+      "timestamp": 6.047651052474976
+    },
+    {
+      "speaker": "Bot",
+      "text": "English is fine, thank you.",
+      "timestamp": 6.978067874908447
+    },
+    {
+      "speaker": "Agent",
+      "text": "Thank you for calling Pivot Point Orthopaed.",
+      "timestamp": 9.519355058670044
+    },
+    {
+      "speaker": "Bot",
+      "text": "Hi, thank you. I\u2019d like to request a refill for my blood pressure medication.",
+      "timestamp": 10.051738023757935
+    },
+    {
+      "speaker": "Agent",
+      "text": "Alright, before we continue, would you like to create a demo patient profile? I just need your first and last name to get started.",
+      "timestamp": 28.156609058380127
+    },
+    {
+      "speaker": "Bot",
+      "text": "Sure, it's Maria Garcia.",
+      "timestamp": 28.87929105758667
+    },
+    {
+      "speaker": "Agent",
+      "text": "Your patient profile has been created and your date of birth is July 4th, 2000 for demo purposes. How may I help you today?",
+      "timestamp": 44.97048997879028
+    },
+    {
+      "speaker": "Bot",
+      "text": "Actually, my date of birth is March 15, 1985. I\u2019d like to request a refill for my blood pressure medication, lisinopril.",
+      "timestamp": 45.856218099594116
+    },
+    {
+      "speaker": "Agent",
+      "text": "Got it. Let me check your current medications. 1 moment please.",
+      "timestamp": 66.14760112762451
+    },
+    {
+      "speaker": "Bot",
+      "text": "Okay, thank you.",
+      "timestamp": 66.67652606964111
+    },
+    {
+      "speaker": "Agent",
+      "text": "What dosage of lease?",
+      "timestamp": 69.09333801269531
+    },
+    {
+      "speaker": "Bot",
+      "text": "I take 20 mg once daily.",
+      "timestamp": 69.58685994148254
+    },
+    {
+      "speaker": "Agent",
+      "text": "That when did you last have your license pro refilled?",
+      "timestamp": 79.94630813598633
+    },
+    {
+      "speaker": "Bot",
+      "text": "I believe it was about a month ago.",
+      "timestamp": 80.63785219192505
+    },
+    {
+      "speaker": "Agent",
+      "text": "Which pharmacy do you use? Please confirm the location.",
+      "timestamp": 90.99123001098633
+    },
+    {
+      "speaker": "Bot",
+      "text": "Walgreens in Evanston, IL.",
+      "timestamp": 91.96500492095947
+    },
+    {
+      "speaker": "Agent",
+      "text": "How many days of lisinopril do you have left?",
+      "timestamp": 101.4004909992218
+    },
+    {
+      "speaker": "Agent",
+      "text": "How many days of your medication do you have left?",
+      "timestamp": 113.41124510765076
+    },
+    {
+      "speaker": "Bot",
+      "text": "I have about 5 days left.",
+      "timestamp": 114.05280613899231
+    },
+    {
+      "speaker": "Agent",
+      "text": "There was a problem submitting your refill request. Let me try again and make sure everything is correct.",
+      "timestamp": 129.23448181152344
+    },
+    {
+      "speaker": "Bot",
+      "text": "Okay, thank you.",
+      "timestamp": 129.9477779865265
+    }
+  ]
+}

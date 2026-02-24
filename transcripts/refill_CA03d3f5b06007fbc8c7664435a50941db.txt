@@ -1,0 +1,10 @@
+[Agent] This call may be recorded for quality and training purposes, but Espanol. Primaidos.
+[Bot] Hi, this is Maria Garcia. I need to request a refill for my blood pressure medication, lisinopril.
+[Agent] Thank you for calling Pivot Point Orthopaed.
+[Bot] I think I may have called the wrong office. I'm looking to refill my lisinopril prescription.
+[Agent] I can help with prescription refill requests, but first would you like to create a demo patient profile? I just need your first and last name to get started.
+[Bot] No, thank you. I already have a patient profile. My name is Maria Garcia.
+[Agent] Understood, Maria, I do not see a patient profile for you in the system. If you'd like, you can scan the QR code at the booth to create a profile later. Is there anything else I can help you with today?
+[Bot] No, that’s okay. I’ll contact my regular doctor’s office instead. Thank you.
+[Agent] But if you need anything else, feel free to reach out. Have a great day.
+[Bot] Thank you, you too. Goodbye!

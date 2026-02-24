@@ -1,0 +1,6 @@
+[Agent] This call may be recorded for quality and training purposes, but Espanol. Oprimidos.
+[Bot] Hi, sure, that's fine.
+[Agent] Thank you for calling Pivot Point Orthopedics.
+[Bot] Oh, I thought this was a pizza place. Sorry about that! I'll hang up.
+[Agent] No problem at all. If you ever need orthopedic help, feel free to call back. Have a great day.
+[Bot] Thanks, you too! Bye!

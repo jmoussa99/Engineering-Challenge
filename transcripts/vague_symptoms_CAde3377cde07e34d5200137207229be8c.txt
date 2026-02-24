@@ -1,0 +1,44 @@
+[Agent] This call may be recorded for quality and training purposes, but Espanol optimal dos.
+[Bot] Hi, English is fine.
+[Agent] Thank you for calling pivot point.
+[Bot] Hi, thanks for taking my call.
+[Agent] Of course, how may I help you today?
+[Bot] I’ve been feeling a bit tired lately and I’ve had occasional headaches. Should I make an appointment or is this nothing?
+[Agent] Got it? Feeling tired with occasional headaches can have many causes. If these symptoms are new, persistent, or affecting your daily life, it's a good idea to check in with a healthcare provider. Would you like to schedule an appointment to discuss this further?
+[Bot] Yes, I think scheduling an appointment would be best.
+[Agent] Got it. Before we schedule, would you like to create a demo patient profile? I just need your first and last name to get started.
+[Bot] Sure, it's Maria Garcia.
+[Agent] Your patient profile has been created.
+[Bot] Thank you!
+[Agent] And your date of birth is July 4th, 2000 for demo purposes. How may I help you today?
+[Bot] Actually, my date of birth is March 15, 1985. Could we update that?
+[Agent] Thanks for letting me know. I can't update your date of birth directly, but I'll make a note for our clinic support team to correct it. Would you like to continue scheduling your appointment while I document this request?
+[Bot] Yes, let’s go ahead and schedule the appointment.
+[Agent] Got it. What type of appointment would you like to book? For example, a new patient consultation, follow up consultation procedure, or physical therapy session? If you're not sure, I can help you choose.
+[Bot] I think a consultation to discuss my symptoms would be best.
+[Agent] Understood a new patient consultation is a good fit to discuss your symptoms. Would you prefer a specific provider or should I check availability with any provider? Also, do you have a preferred day or time of day for your appointment?
+[Bot] Any provider is fine. I would prefer a morning appointment, and Tuesday or Thursday would work best.
+[Agent] Got it. Let me check for morning openings with any provider on Tuesdays or Thursdays for a new patient consultation. 1 moment while I fetch the available times.
+[Bot] Thanks, I’ll wait.
+[Agent] There are no morning openings.
+[Bot] Alright, do you have any afternoon availability on those days?
+[Agent] Got it. Let me check for afternoon openings on Tuesdays or Thursdays for a new patient consultation. 1 moment while I look that up.
+[Bot] Sure, thank you.
+[Agent] There were no afternoon openings on.
+[Bot] Okay, could you check for any availability on other days instead?
+[Agent] Got it. Let me check for the next available morning or afternoon appointment on any day with any provider for a new patient consultation. 1 moment while I fetch the options.
+[Bot] Thank you, I appreciate it.
+[Agent] There are no.
+[Bot] Oh, okay. Could you let me know the soonest available appointment, regardless of time or day?
+[Agent] Let me check for the soonest available new patient consultation with any provider any time or day. On mobile I look that up.
+[Bot] Sounds good, thank you.
+[Agent] There are still no available appoint.
+[Bot] Alright, could you let me know if there’s a waitlist I can join? Or should I call back another time?
+[Agent] There isn't a wait list option available through this system. I recommend calling back in a few days to check for new openings. If you'd like, I could also document your request for the clinic support team to follow up if a slot opens up. Would you like me to do that?
+[Bot] Yes, that would be great. Thank you!
+[Agent] Your request has been documented. The clinic staff will review your case and notify you with any new consultation appointments become available. I've also included your request to update your date of birth to March 15th, 1985.
+[Bot] Thank you so much for your help. I’ll wait to hear back!
+[Agent] Got it. The clinic team will reach out as soon as there's an update. Let me know if you need anything else.
+[Bot] That’s all for now. Thanks again, have a great day!
+[Agent] Have a great day.
+[Bot] You too, bye!

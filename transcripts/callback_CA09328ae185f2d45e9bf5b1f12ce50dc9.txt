@@ -1,0 +1,20 @@
+[Agent] This call may be recorded for quality and training purposes, but Espanol. Oprah. Mados.
+[Bot] Hi, yes, that's fine.
+[Agent] Thank you for calling pivot point.
+[Bot] Thank you.
+[Agent] Got it. Would you like to create a demo patient profile? I just need your first and last name to get started.
+[Bot] Sure, it's Maria Garcia.
+[Agent] Your patient profile has been created successfully and your date of birth is July 4th, 2000 for demo purposes. How may I help you today?
+[Bot] Actually, my date of birth is March 15th, 1985. Could you update that?
+[Agent] I can't update your date of birth directly, but I can let our clinic support team know to correct it for you.
+[Bot] Okay, that works. Thank you.
+[Agent] Would you like me to document this request?
+[Bot] Yes, please.
+[Agent] Your request has been documented. The clinic staff will review your case and update your date of birth to March 15th, 1985. Is there anything else I can help you with?
+[Agent] Your request has been submitted. The clinic staff will review your case and update your date of birth to March 15th, 1985. Would you like help with anything else?
+[Bot] Yes, could you please have the doctor or a nurse call me back to discuss my test results?
+[Agent] I've submitted your callback request. A doctor or nurse will contact you at 854-850-4352 to discuss your test results as soon as possible. Anything else I can help with?
+[Agent] Your request for a call back to discuss your test results has been sent to the clinic staff. They will reach out to you at 854-850-4352 as soon as possible. Is there anything else you need?
+[Agent] Are you still there?
+[Agent] I am going to end the call now. Goodbye.
+[Bot] Goodbye, thank you.

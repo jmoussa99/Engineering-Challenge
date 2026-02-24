@@ -1,0 +1,14 @@
+[Agent] This call may be recorded for quality and training purposes, but Espanol Oprimados.
+[Bot] Hola, necesito hacer una cita.
+[Agent] Thank you for calling pivot.
+[Bot] Gracias, ¿puedo hacer una cita, por favor?
+[Agent] Would you like me to connect you to a Spanish speaking agent?
+[Bot] Sí, por favor.
+[Agent] Colona Gente. Cabin glass.
+[Bot] Lo siento, no entendí. ¿Puede repetirlo, por favor?
+[Agent] Connecting you to a Spanish speaking agent. Now please hold.
+[Bot] Gracias.
+[Agent] You're welcome, connecting you now.
+[Bot] Muy amable, gracias.
+[Agent] You're very welcome, have a great day.
+[Bot] Igualmente, gracias.

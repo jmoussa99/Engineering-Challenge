@@ -1,0 +1,107 @@
+{
+  "call_sid": "CAf24ed16d3d49d5c67b869e9c2c836cb5",
+  "scenario_name": "insurance",
+  "duration_seconds": 137.9567449092865,
+  "utterances": [
+    {
+      "speaker": "Agent",
+      "text": "This call may be recorded for quality and training purposes, but Espanol. Primaidos.",
+      "timestamp": 6.012611150741577
+    },
+    {
+      "speaker": "Bot",
+      "text": "Hello, English is fine, thank you.",
+      "timestamp": 6.621779918670654
+    },
+    {
+      "speaker": "Agent",
+      "text": "Thank you for calling pip.",
+      "timestamp": 8.939934015274048
+    },
+    {
+      "speaker": "Bot",
+      "text": "Hi, I'm Maria Garcia.",
+      "timestamp": 10.858078002929688
+    },
+    {
+      "speaker": "Agent",
+      "text": "Hi Maria, would you like to create a demo patient profile? I just need your first and last name to get started.",
+      "timestamp": 22.325456142425537
+    },
+    {
+      "speaker": "Bot",
+      "text": "Sure, my name is Maria Garcia.",
+      "timestamp": 22.917230129241943
+    },
+    {
+      "speaker": "Agent",
+      "text": "Your patient profile has been created successfully.",
+      "timestamp": 36.57233905792236
+    },
+    {
+      "speaker": "Bot",
+      "text": "Thank you! Could you let me know which insurance plans your office accepts and if I need a referral?",
+      "timestamp": 37.254353046417236
+    },
+    {
+      "speaker": "Agent",
+      "text": "And your date of birth is July 4th, 2000 for demo purposes. How may I help you today?",
+      "timestamp": 42.56500506401062
+    },
+    {
+      "speaker": "Bot",
+      "text": "Actually, my date of birth is March 15, 1985. I wanted to ask which insurance plans your office accepts and if I need a referral.",
+      "timestamp": 43.79403209686279
+    },
+    {
+      "speaker": "Agent",
+      "text": "Divide Point Orthopedics accepts most insurance plans and welcomes new patients. Usually do not need a referral, but some insurance plans may require one. It's best to check with your insurance provider to confirm. Would you like to update your date of birth to March 15th, 1985 in your records?",
+      "timestamp": 76.71970987319946
+    },
+    {
+      "speaker": "Bot",
+      "text": "Yes, please update it to March 15, 1985. Thank you for the information!",
+      "timestamp": 78.1577501296997
+    },
+    {
+      "speaker": "Agent",
+      "text": "Got it. Let me update your date of birth to March 15th, 1985.",
+      "timestamp": 95.38616013526917
+    },
+    {
+      "speaker": "Bot",
+      "text": "Thank you!",
+      "timestamp": 95.96832728385925
+    },
+    {
+      "speaker": "Agent",
+      "text": "One moment.",
+      "timestamp": 97.07417488098145
+    },
+    {
+      "speaker": "Bot",
+      "text": "Sure, no problem.",
+      "timestamp": 97.545578956604
+    },
+    {
+      "speaker": "Agent",
+      "text": "Got it I'll update your date of birth to March 15th 1985 is there anything else I can help you with today your request to update your date of birth to March 15th 1985 hectares been submitted the clinic staff will review and update your record soon is there anything else I can help you with.",
+      "timestamp": 123.6970329284668
+    },
+    {
+      "speaker": "Bot",
+      "text": "No, that\u2019s all for now. Thank you very much!",
+      "timestamp": 124.5661392211914
+    },
+    {
+      "speaker": "Agent",
+      "text": "Got it. Have a great day.",
+      "timestamp": 133.95170617103577
+    },
+    {
+      "speaker": "Bot",
+      "text": "You too, thank you!",
+      "timestamp": 134.8830041885376
+    }
+  ]
+}

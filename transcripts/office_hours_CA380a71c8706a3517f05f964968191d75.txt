@@ -1,0 +1,12 @@
+[Agent] This call may be recorded for quality and training purposes, but Espanol. Primaidos.
+[Bot] Hi, English is fine.
+[Agent] Thank you for calling Pivot Point orthopedics. Would you like to create?
+[Bot] Yes, I’d like to create a profile.
+[Agent] Great. Can you please tell me your first and last name?
+[Bot] Maria Garcia.
+[Agent] Your patient profile has been created successfully and your date of birth is July 4th, 2000 for demo purposes. How may I help you today?
+[Bot] Actually, my date of birth is March 15, 1985. I wanted to ask about your office hours and if you have weekend availability.
+[Agent] Got it. I have your date of birth as March 15th, 1985. Pivot Point Orthopedics is open Monday through Friday. We do not have weekend hours. Is there anything else you'd like to know?
+[Bot] Thank you for letting me know. No, that’s all for now. Have a great day!
+[Agent] Got it. If you need anything else, just call. Have a great day.
+[Bot] Thank you, you too! Bye!

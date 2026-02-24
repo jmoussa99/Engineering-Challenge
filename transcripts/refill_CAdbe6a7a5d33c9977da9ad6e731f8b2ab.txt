@@ -1,0 +1,21 @@
+[Agent] This call may be recorded for quality and training purposes, but Espanol optimal dos.
+[Bot] English is fine, thank you.
+[Agent] Thank you for calling Pivot Point Orthopaed.
+[Bot] Hi, thank you. I’d like to request a refill for my blood pressure medication.
+[Agent] Alright, before we continue, would you like to create a demo patient profile? I just need your first and last name to get started.
+[Bot] Sure, it's Maria Garcia.
+[Agent] Your patient profile has been created and your date of birth is July 4th, 2000 for demo purposes. How may I help you today?
+[Bot] Actually, my date of birth is March 15, 1985. I’d like to request a refill for my blood pressure medication, lisinopril.
+[Agent] Got it. Let me check your current medications. 1 moment please.
+[Bot] Okay, thank you.
+[Agent] What dosage of lease?
+[Bot] I take 20 mg once daily.
+[Agent] That when did you last have your license pro refilled?
+[Bot] I believe it was about a month ago.
+[Agent] Which pharmacy do you use? Please confirm the location.
+[Bot] Walgreens in Evanston, IL.
+[Agent] How many days of lisinopril do you have left?
+[Agent] How many days of your medication do you have left?
+[Bot] I have about 5 days left.
+[Agent] There was a problem submitting your refill request. Let me try again and make sure everything is correct.
+[Bot] Okay, thank you.

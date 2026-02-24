@@ -1,0 +1,57 @@
+{
+  "call_sid": "CAb71345a8f1cbb89dd74d578f3efac2d9",
+  "scenario_name": "simple_appointment",
+  "duration_seconds": 56.22911715507507,
+  "utterances": [
+    {
+      "speaker": "Agent",
+      "text": "This call may be recorded for quality and training purposes, but Espanol optimizes.",
+      "timestamp": 6.01831316947937
+    },
+    {
+      "speaker": "Bot",
+      "text": "Hi, I need to schedule a new patient appointment for a general checkup. Do you have anything available next Tuesday morning?",
+      "timestamp": 7.488515138626099
+    },
+    {
+      "speaker": "Agent",
+      "text": "Thank you for calling Pivot Point Orthopedics. Would you like to create a demo patient profile? I just need your first name and last name to get started.",
+      "timestamp": 16.056725025177002
+    },
+    {
+      "speaker": "Bot",
+      "text": "Sure, my name is Maria Garcia.",
+      "timestamp": 16.67658519744873
+    },
+    {
+      "speaker": "Agent",
+      "text": "Hi, welcome to Pivot Point Orthopedics. Would you like to create a demo patient profile? I just need your first and last name to get started.",
+      "timestamp": 33.36511206626892
+    },
+    {
+      "speaker": "Bot",
+      "text": "Yes, it's Maria Garcia.",
+      "timestamp": 33.881399154663086
+    },
+    {
+      "speaker": "Agent",
+      "text": "Are you still there?",
+      "timestamp": 42.37759733200073
+    },
+    {
+      "speaker": "Bot",
+      "text": "Yes, I'm here.",
+      "timestamp": 43.07017707824707
+    },
+    {
+      "speaker": "Agent",
+      "text": "I am going to end the call now.",
+      "timestamp": 53.01971912384033
+    },
+    {
+      "speaker": "Bot",
+      "text": "Okay, thank you.",
+      "timestamp": 53.68040227890015
+    }
+  ]
+}

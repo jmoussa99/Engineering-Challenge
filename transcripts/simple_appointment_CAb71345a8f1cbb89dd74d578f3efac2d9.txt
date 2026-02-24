@@ -1,0 +1,10 @@
+[Agent] This call may be recorded for quality and training purposes, but Espanol optimizes.
+[Bot] Hi, I need to schedule a new patient appointment for a general checkup. Do you have anything available next Tuesday morning?
+[Agent] Thank you for calling Pivot Point Orthopedics. Would you like to create a demo patient profile? I just need your first name and last name to get started.
+[Bot] Sure, my name is Maria Garcia.
+[Agent] Hi, welcome to Pivot Point Orthopedics. Would you like to create a demo patient profile? I just need your first and last name to get started.
+[Bot] Yes, it's Maria Garcia.
+[Agent] Are you still there?
+[Bot] Yes, I'm here.
+[Agent] I am going to end the call now.
+[Bot] Okay, thank you.

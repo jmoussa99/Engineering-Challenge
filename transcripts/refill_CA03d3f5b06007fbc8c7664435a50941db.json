@@ -1,0 +1,57 @@
+{
+  "call_sid": "CA03d3f5b06007fbc8c7664435a50941db",
+  "scenario_name": "refill",
+  "duration_seconds": 76.32169699668884,
+  "utterances": [
+    {
+      "speaker": "Agent",
+      "text": "This call may be recorded for quality and training purposes, but Espanol. Primaidos.",
+      "timestamp": 6.384344100952148
+    },
+    {
+      "speaker": "Bot",
+      "text": "Hi, this is Maria Garcia. I need to request a refill for my blood pressure medication, lisinopril.",
+      "timestamp": 7.293549060821533
+    },
+    {
+      "speaker": "Agent",
+      "text": "Thank you for calling Pivot Point Orthopaed.",
+      "timestamp": 10.16407299041748
+    },
+    {
+      "speaker": "Bot",
+      "text": "I think I may have called the wrong office. I'm looking to refill my lisinopril prescription.",
+      "timestamp": 10.901047945022583
+    },
+    {
+      "speaker": "Agent",
+      "text": "I can help with prescription refill requests, but first would you like to create a demo patient profile? I just need your first and last name to get started.",
+      "timestamp": 31.040644884109497
+    },
+    {
+      "speaker": "Bot",
+      "text": "No, thank you. I already have a patient profile. My name is Maria Garcia.",
+      "timestamp": 31.782371997833252
+    },
+    {
+      "speaker": "Agent",
+      "text": "Understood, Maria, I do not see a patient profile for you in the system. If you'd like, you can scan the QR code at the booth to create a profile later. Is there anything else I can help you with today?",
+      "timestamp": 54.97300672531128
+    },
+    {
+      "speaker": "Bot",
+      "text": "No, that\u2019s okay. I\u2019ll contact my regular doctor\u2019s office instead. Thank you.",
+      "timestamp": 56.0134437084198
+    },
+    {
+      "speaker": "Agent",
+      "text": "But if you need anything else, feel free to reach out. Have a great day.",
+      "timestamp": 72.11525082588196
+    },
+    {
+      "speaker": "Bot",
+      "text": "Thank you, you too. Goodbye!",
+      "timestamp": 72.80464315414429
+    }
+  ]
+}

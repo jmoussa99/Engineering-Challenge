@@ -1,0 +1,11 @@
+# Architecture
+
+The bot uses a real-time audio pipeline. Twilio places an outbound call to the Pretty Good AI test line (Athena) and connects that call to our server via a **bidirectional WebSocket** media stream. Inbound audio (what the AI agent says) is streamed to **STT** (Azure Speech or Deepgram) for speech-to-text. When the STT signals a final result, we send the transcript to the **LLM** (Azure OpenAI or OpenAI) to generate a natural patient response, then convert that text to speech with **TTS** (Azure Speech or OpenAI), encode to 8 kHz mulaw, and send the audio back over the same WebSocket so Twilio plays it to the other party. Each call is driven by a **scenario** (persona, goal, and optional instructions). Transcripts are logged per utterance and saved as JSON and plain text after each call; a separate **analysis** step runs the same LLM over all transcripts to produce a structured bug report.
+
+**Service selection (env-driven):**
+
+- **LLM (chat + analysis):** If `AZURE_OPENAI_ENDPOINT` and `AZURE_OPENAI_API_KEY` are set, the app uses **Azure OpenAI** with the configured chat deployment (e.g. `gpt-4o`). Otherwise it uses **OpenAI** (`gpt-4o-mini` for chat, `gpt-4o` for analysis).
+- **STT:** If `AZURE_SPEECH_KEY` and `AZURE_SPEECH_REGION` are set, the app uses **Azure Speech** (push stream, 8 kHz 16-bit PCM from Twilio mulaw). Otherwise it uses **Deepgram** (streaming mulaw).
+- **TTS:** If the same `AZURE_SPEECH_KEY` and `AZURE_SPEECH_REGION` are set, the app uses **Azure Speech** with `Raw8Khz16BitMonoPcm`, then converts to mulaw. Otherwise it uses **OpenAI TTS** (WAV), resamples to 8 kHz, and converts to mulaw. Twilio always receives mulaw 8 kHz mono.
+
+**Design choices:** Twilio was chosen for telephony and bidirectional media streams. STT can be Azure Speech (one service for both speech directions) or Deepgram. The server is FastAPI with a single WebSocket endpoint. The pipeline runs per-call and coordinates STT, LLM, and TTS with a lock so only one response is generated and sent at a time. No separate queue or worker process—everything runs inside the server process. Azure options allow running the stack on Azure OpenAI and Azure Speech while keeping the option to use OpenAI and Deepgram for flexibility or cost control.

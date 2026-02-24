@@ -1,0 +1,20 @@
+[Agent] This call may be recorded for quality and training purposes, but Espanol Primitos.
+[Bot] Hi, English is fine.
+[Agent] Thank you for calling pivot point.
+[Bot] Hi, thank you! I'd like to set up a follow-up appointment and also request a refill for my allergy medication, please.
+[Agent] Got it.
+[Bot] Okay, sure. What do you need from me to get started?
+[Agent] Before we get started, would you like to create a demo?
+[Bot] Yes, please.
+[Agent] Great, I just need your first name and last name to create your demo patient profile. Could you please provide those?
+[Bot] Maria Garcia.
+[Agent] Your patient profile has been created successfully and your date of birth is July 4th, 2000 for demo purposes. How may I help you today?
+[Bot] My actual date of birth is March 15, 1985. Could you update that in my profile, please?
+[Agent] I can't update your date of birth directly, but I'll let our clinic support team though to make this change for you. I'll document your request now.
+[Bot] Thank you! Now, I’d like to schedule a follow-up appointment for next week and also request a refill for my allergy medication. Can you help with both?
+[Agent] Got it. I'll help with both your follow up appointment for next week and your allergy medication refill. Let me get started on these requests now.
+[Bot] Thank you!
+[Agent] Both requests have been submitted.
+[Bot] That’s great, thank you so much! Have a good day.
+[Agent] Got it. Have a good day.
+[Bot] You too, thanks!

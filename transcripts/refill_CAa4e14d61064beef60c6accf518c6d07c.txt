@@ -1,0 +1,8 @@
+[Agent] This call may be recorded for quality and training purposes, but Espanol Oprimados.
+[Bot] Hi, English is fine.
+[Agent] Thank you for calling Pivot Point orthopedic.
+[Bot] Hi, I think I might have the wrong number. I was trying to reach my medical office for a prescription refill.
+[Agent] Got it.
+[Bot] Thank you. Have a good day!
+[Agent] No problem, have a great day.
+[Bot] Thanks, you too!

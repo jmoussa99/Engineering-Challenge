@@ -1,0 +1,37 @@
+{
+  "call_sid": "CA65e393d5343e5f7a16478d14328baba2",
+  "scenario_name": "wrong_number",
+  "duration_seconds": 30.860836029052734,
+  "utterances": [
+    {
+      "speaker": "Agent",
+      "text": "This call may be recorded for quality and training purposes, but Espanol. Oprimidos.",
+      "timestamp": 6.303899765014648
+    },
+    {
+      "speaker": "Bot",
+      "text": "Hi, sure, that's fine.",
+      "timestamp": 6.967478036880493
+    },
+    {
+      "speaker": "Agent",
+      "text": "Thank you for calling Pivot Point Orthopedics.",
+      "timestamp": 10.26474380493164
+    },
+    {
+      "speaker": "Bot",
+      "text": "Oh, I thought this was a pizza place. Sorry about that! I'll hang up.",
+      "timestamp": 10.840418100357056
+    },
+    {
+      "speaker": "Agent",
+      "text": "No problem at all. If you ever need orthopedic help, feel free to call back. Have a great day.",
+      "timestamp": 26.800169944763184
+    },
+    {
+      "speaker": "Bot",
+      "text": "Thanks, you too! Bye!",
+      "timestamp": 27.477005004882812
+    }
+  ]
+}

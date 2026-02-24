@@ -1,0 +1,127 @@
+{
+  "call_sid": "CAd248774dd3dbd292f533a137a42e70d9",
+  "scenario_name": "reschedule",
+  "duration_seconds": 236.3549211025238,
+  "utterances": [
+    {
+      "speaker": "Agent",
+      "text": "This call may be recorded for quality and training purposes, but Espanol optimal dos.",
+      "timestamp": 5.99797511100769
+    },
+    {
+      "speaker": "Bot",
+      "text": "Hi, I prefer to speak in English, please.",
+      "timestamp": 6.708609104156494
+    },
+    {
+      "speaker": "Agent",
+      "text": "Thank you for calling pivot point.",
+      "timestamp": 9.14875078201294
+    },
+    {
+      "speaker": "Bot",
+      "text": "Hi, this is Maria Garcia. I have an appointment on Thursday at 2 PM, and I\u2019d like to reschedule it to Friday afternoon if possible.",
+      "timestamp": 9.962054014205933
+    },
+    {
+      "speaker": "Agent",
+      "text": "Audit Maria, before I help with your appointment, would you like to create a demo patient profile? I just need your first and last name to get started.",
+      "timestamp": 31.902510166168213
+    },
+    {
+      "speaker": "Bot",
+      "text": "I already have a profile with you. My name is Maria Garcia.",
+      "timestamp": 33.22394394874573
+    },
+    {
+      "speaker": "Agent",
+      "text": "I don't see a profile for you yet, Maria. Would you like me to create a demo patient profile? Now I just need your first and last name.",
+      "timestamp": 50.557536125183105
+    },
+    {
+      "speaker": "Bot",
+      "text": "Yes, that\u2019s fine. My name is Maria Garcia.",
+      "timestamp": 51.59408903121948
+    },
+    {
+      "speaker": "Agent",
+      "text": "Your patient profile has been created and your date of birth is July 4th, 2000 for demo purposes. How may I help you today?",
+      "timestamp": 69.93945813179016
+    },
+    {
+      "speaker": "Bot",
+      "text": "Actually, my date of birth is March 15, 1985. I\u2019d like to reschedule my appointment from Thursday at 2 PM to Friday afternoon, please.",
+      "timestamp": 70.98115587234497
+    },
+    {
+      "speaker": "Agent",
+      "text": "Got it. Maria, let me check your upcoming appointment and find available times for Friday afternoon. One moment while I look that up.",
+      "timestamp": 96.20350909233093
+    },
+    {
+      "speaker": "Bot",
+      "text": "Thank you!",
+      "timestamp": 96.95408010482788
+    },
+    {
+      "speaker": "Agent",
+      "text": "I found openings on Thursday at 3:45 PM, 4:30 PM, and 5:15 PM, but nothing for Friday afternoon. Would you like to move your appointment to one of these Thursday times or keep looking for a later date?",
+      "timestamp": 117.64303398132324
+    },
+    {
+      "speaker": "Bot",
+      "text": "I\u2019d prefer a Friday afternoon if possible. Could you check for other dates or times later in the week?",
+      "timestamp": 118.70694994926453
+    },
+    {
+      "speaker": "Agent",
+      "text": "There are no Friday afternoon opening, but I do see several times available on Tuesday, March 10th including three PM, 345 PM, 4:30 PM, and 5:15 PM. Would you like to move your appointment to one of those or keep looking for a different day?",
+      "timestamp": 148.61138892173767
+    },
+    {
+      "speaker": "Bot",
+      "text": "Tuesday, March 10th at 4:30 PM works for me. Let\u2019s go with that, please.",
+      "timestamp": 149.43104696273804
+    },
+    {
+      "speaker": "Agent",
+      "text": "You'd like to reschedule your new patient consultation to Tuesday, March 10th at 4:30 PM with Doctor Dougie Hauser. Can you confirm this is correct before I make the change?",
+      "timestamp": 170.97233414649963
+    },
+    {
+      "speaker": "Bot",
+      "text": "Yes, that\u2019s correct. Please go ahead and make the change.",
+      "timestamp": 171.74961113929749
+    },
+    {
+      "speaker": "Agent",
+      "text": "Your appointment is now set for Tuesday, March 10th at 4:30 PM with Doctor Duty Houser. Please bring a government issued photo ID and your insurance card to your visit. Would you like a text message reminder for this appointment?",
+      "timestamp": 197.18355202674866
+    },
+    {
+      "speaker": "Bot",
+      "text": "Yes, a text reminder would be great. Thank you!",
+      "timestamp": 198.08619093894958
+    },
+    {
+      "speaker": "Agent",
+      "text": "You'll get a text reminder soon at your number ending in 4352. If you need anything else, just let me know.",
+      "timestamp": 215.18903994560242
+    },
+    {
+      "speaker": "Bot",
+      "text": "That\u2019s perfect, thank you! I\u2019m all set. Have a great day!",
+      "timestamp": 216.44420790672302
+    },
+    {
+      "speaker": "Agent",
+      "text": "Got it. Maria, your appointment is confirmed and your reminder is on the way. Have a great day.",
+      "timestamp": 232.11749696731567
+    },
+    {
+      "speaker": "Bot",
+      "text": "Thank you! You too!",
+      "timestamp": 232.91132998466492
+    }
+  ]
+}

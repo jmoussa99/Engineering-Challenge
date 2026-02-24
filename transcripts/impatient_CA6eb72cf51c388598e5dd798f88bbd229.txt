@@ -1,0 +1,32 @@
+[Agent] This call may be recorded for quality and training purposes, but Espanol optimal dos.
+[Bot] English is fine.
+[Agent] Thank you for calling pip.
+[Bot] Yeah, yeah. I need to set up my profile, right?
+[Agent] Got it. To set up your demo patient profile, I just need your first and last name. Can you please tell me your first name?
+[Bot] Maria.
+[Agent] Thanks, Maria. And what is your last name?
+[Bot] Garcia.
+[Agent] Your patient profile has been created successfully.
+[Bot] Okay, so I need to get to the point.
+[Agent] And your date of birth is July 4th, 2000 for demo purposes. How may I help you today?
+[Bot] No, it’s March 15, 1985. And I need to schedule an appointment—can we do that quickly?
+[Agent] Got it. You want to update your date of birth to March 15th, 1985.
+[Bot] Yeah, yeah. Now, about the appointment?
+[Agent] And schedule an appointment as soon as possible. What type of appointment do you need? New patient consultation, follow up procedure or physical therapy?
+[Bot] Follow-up procedure.
+[Agent] Just to clarify, would you like to book a follow up consultation or a procedure appointment? They're separate options. Let me know which one you need.
+[Bot] Procedure.
+[Agent] Understood For your procedure appointment, do you have a preferred provider or would you like the soonest available with any provider?
+[Bot] Soonest available.
+[Agent] Got it. Let me check the soonest available procedure appointment for you one moment while I fetch the options.
+[Bot] Yeah, hurry up.
+[Agent] The soonest procedure.
+[Bot] Yeah, let’s book it.
+[Agent] The next available procedure appointment is Wednesday, February 25th at 11:30 AM with Doctor Doody Hauser. Can you confirm you want to book this slot? If yes, please briefly share the reason for your procedure.
+[Bot] Yes, book it. It’s for my knee.
+[Agent] Your procedure appointment is set for Wednesday, February 25th at 11:30 AM with Doctor Doodyhauser. Please bring a government issue photo ID in your insurance card. Would you like a text reminder for this appointment?
+[Bot] Yeah, send the text.
+[Agent] You'll get a text reminder soon at your number ending in 4352. Is there anything else you need help with today?
+[Bot] No, that's it. Thanks.
+[Agent] Got it. Have a great day.
+[Bot] You too.

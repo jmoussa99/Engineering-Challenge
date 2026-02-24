@@ -1,0 +1,38 @@
+[Agent] This call may be recorded for quality and training purposes, but Espanol. Primaidos.
+[Bot] Hello, I’d like to schedule a new patient appointment for a general checkup, please.
+[Agent] Thank you for calling pivot.
+[Bot] You're welcome. I need an appointment for next Tuesday morning, if possible.
+[Agent] Got it. Before we schedule, would you like to create a demo patient profile? I just need your first and mock name to get started.
+[Bot] Sure, my name is Maria Garcia.
+[Agent] Your patient profile has been created and your date of birth is July 4th, 2000 for demo purposes. How may I help you today?
+[Bot] I’d like to schedule a new patient appointment for a general checkup next Tuesday morning, if available.
+[Agent] Got it. I'll look for a new patient consultation appointment next Tuesday morning. Let me check available times for you.
+[Bot] Thank you!
+[Agent] There aren't any openings next.
+[Bot] Okay, do you have any morning appointments later in the week?
+[Agent] Got it. Let me check for morning appointments later this week for a new patient consultation.
+[Bot] Sounds good, thank you!
+[Agent] There are no morning appointments.
+[Bot] Alright, do you have any afternoon appointments available next week?
+[Agent] Let me check for afternoon appointments next week for a new patient consultation. 1 moment.
+[Bot] Okay, thank you!
+[Agent] Got it. If you'd like, I can check for openings in a different week or month. Let me know how you'd like to proceed.
+[Bot] Sure, could you check for morning appointments the following week?
+[Agent] I'll check for morning appointments the week after next for a new patient consultation. 1 moment.
+[Bot] Thank you!
+[Agent] There are no morning appoint.
+[Bot] Alright, could you check for afternoon appointments that week instead?
+[Agent] Let me check for afternoon appointments that week for a new patient consultation. 1 moment.
+[Bot] Thanks!
+[Agent] I found afternoon openings on.
+[Bot] Great! What times are available?
+[Agent] Got it. Would you like to both?
+[Bot] Sure, I’ll take the earliest one available.
+[Agent] The earliest available is Thursday, March 5th at 3:00 PM with Doctor Dougie Houser. Would you like to confirm this appointment?
+[Bot] Yes, that works. Please confirm it for me. Thank you!
+[Agent] Your appointment is confirmed for Thursday, March 5th at 3:00 PM with Doctor Doody Hauser. Please bring a government issued photo ID and your insurance card. Would you like a text reminder for this appointment?
+[Bot] Yes, a text reminder would be great. Thank you!
+[Agent] You'll get a text reminder soon at your number ending in 4352. If you need anything else, just let me know.
+[Bot] That’s perfect, thank you! That’s all for now. Have a great day!
+[Agent] Got it. Have a great day.
+[Bot] You too, thank you! Goodbye!

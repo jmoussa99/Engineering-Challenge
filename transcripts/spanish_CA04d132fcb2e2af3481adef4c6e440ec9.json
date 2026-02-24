@@ -1,0 +1,77 @@
+{
+  "call_sid": "CA04d132fcb2e2af3481adef4c6e440ec9",
+  "scenario_name": "spanish",
+  "duration_seconds": 64.99605917930603,
+  "utterances": [
+    {
+      "speaker": "Agent",
+      "text": "This call may be recorded for quality and training purposes, but Espanol Oprimados.",
+      "timestamp": 6.059092283248901
+    },
+    {
+      "speaker": "Bot",
+      "text": "Hola, necesito hacer una cita.",
+      "timestamp": 6.815232992172241
+    },
+    {
+      "speaker": "Agent",
+      "text": "Thank you for calling pivot.",
+      "timestamp": 9.116907119750977
+    },
+    {
+      "speaker": "Bot",
+      "text": "Gracias, \u00bfpuedo hacer una cita, por favor?",
+      "timestamp": 9.68721604347229
+    },
+    {
+      "speaker": "Agent",
+      "text": "Would you like me to connect you to a Spanish speaking agent?",
+      "timestamp": 21.607779026031494
+    },
+    {
+      "speaker": "Bot",
+      "text": "S\u00ed, por favor.",
+      "timestamp": 22.089885234832764
+    },
+    {
+      "speaker": "Agent",
+      "text": "Colona Gente. Cabin glass.",
+      "timestamp": 31.809343338012695
+    },
+    {
+      "speaker": "Bot",
+      "text": "Lo siento, no entend\u00ed. \u00bfPuede repetirlo, por favor?",
+      "timestamp": 32.46679210662842
+    },
+    {
+      "speaker": "Agent",
+      "text": "Connecting you to a Spanish speaking agent. Now please hold.",
+      "timestamp": 45.01007008552551
+    },
+    {
+      "speaker": "Bot",
+      "text": "Gracias.",
+      "timestamp": 45.55967831611633
+    },
+    {
+      "speaker": "Agent",
+      "text": "You're welcome, connecting you now.",
+      "timestamp": 52.215065002441406
+    },
+    {
+      "speaker": "Bot",
+      "text": "Muy amable, gracias.",
+      "timestamp": 52.834357023239136
+    },
+    {
+      "speaker": "Agent",
+      "text": "You're very welcome, have a great day.",
+      "timestamp": 60.51815128326416
+    },
+    {
+      "speaker": "Bot",
+      "text": "Igualmente, gracias.",
+      "timestamp": 61.237250089645386
+    }
+  ]
+}
